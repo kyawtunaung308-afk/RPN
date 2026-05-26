@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brew Haven - Coffee Selection</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- Typed.js -->
+    <!-- <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script> -->
+
+    <!-- AOS.js -->
+    <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="navbar">
+                <div class="logo">
+                    <img src="images/icon.png" alt="Logo Icon" class="logo-icon">
+                    BeanBoutique
+                </div>
+                <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+                <ul class="menu" id="navMenu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="coffee.html">Coffee Selection</a></li>
+                    <li><a href="equipment.html">Brewing Equipment</a></li>
+                    <li>
+                        <a href="#">Services ⏷</a>
+                        <div class="dropdown">
+                            <a href="events.html">Events and Workshops</a>
+                            <a href="offers.html">Special Offers and Scriptions</a>
+                            <a href="cart.html">Shopping Cart</a>
+                        </div>
+                    </li>
+                    <li><a href="register.html">Sign In</a></li>
+                </ul>
+                <!-- <div class="search-container">
+                    <form action="/action_page.php">
+                        <input type="text" placeholder="Search.." name="search" class="search-box">
+                        <button type="submit"><i class="fa fa-search"></i></button>
+                    </form>
+                </div> -->
+                <div class="search-container">
+                    <input type="text" id="productSearch" class="search-box" placeholder=""
+                        onkeyup="filterProducts()" />
+                    <button><i class="fa fa-search"></i></button>
+                </div>
+
+            </div>
+        </nav>
+
+    </header>
+    <div class="container">
+        <!-- <h1>Brew Haven Coffee Selection</h1> -->
+        <p class="subtitle"></p>
+    </div>
+
+
+    <main class="container">
+        <div class="coffee-grid">
+            <!-- Coffee Card 1 -->
+            <!-- fade-up, zoom-in, flip-left, slide-right -->
+            <div class="coffee-card" data-aos="fade-up" data-aos-delay="200" data-aos-duration="800">
+                <!-- <div class="coffee-card"> -->
+                <img src="images/espresso machine.avif" alt="Espresso Machines" class="coffee-image">
+                <div class="coffee-content">
+                    <h2 class="coffee-name">Espresso Machines</h2>
+                    <p class="coffee-description">Ideal for control enthusiasts, allowing manual
+                        adjustment of brew time, temperature, and pressure. Look for models with PID controllers for
+                        precision </p>
+                    <div class="brewing-methods">
+                        <h3>Usage Tip: </h3>
+                        <ul>
+                            <li>Preheat the machine and portafilter to avoid temperature fluctuations. </li>
+                            <li>For home use, clean the group head weekly to prevent residue buildup</li>
+                        </ul>
+                    </div>
+                    <div class="price-and-cart">
+                        <p class="price">$41.90</p>
+                        <button class="btn add-to-cart" data-name="Espresso Machines" data-price="41.90">Add to
+                            Cart</button>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Coffee Card 2 -->
+            <div class="coffee-card" data-aos="fade-up" data-aos-delay="200" data-aos-duration="800">
+                <img src="images/french press.avif" alt="French Press" class="coffee-image">
+                <div class="coffee-content">
+                    <h2 class="coffee-name">French Press (Cafetière)</h2>
+                    <p class="coffee-description">A manual brewer with a mesh plunger, producing full-bodied coffee by
+                        steeping coarse grounds in hot water. Retains essential oils for a robust flavor</p>
+                    <div class="brewing-methods">
+                        <h3>Usage Tip: </h3>
+                        <ul>
+                            <li>Use 30g coarse-ground coffee per 500mL water at 205°F (96°C).</li>
+                            <li>Bloom with half the water for 30 seconds, stir, then add remaining water.</li>
+                            <li>Steep for 4 minutes, then press slowly and decant immediately to avoid over-extraction
+                            </li>
+                            <li>Clean the mesh filter thoroughly after each use to prevent bitter residues</li>
+                        </ul>
+                    </div>
+                    <div class="price-and-cart">
+                        <p class="price">$2.99</p>
+                        <button class="btn add-to-cart" data-name="French Press (Cafetière)" data-price="2.99">Add to
+                            Cart</button>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Coffee Card 3 -->
+            <div class="coffee-card" data-aos="fade-up" data-aos-delay="200" data-aos-duration="800">
+                <img src="images/Pour-Over Brewers (V60, Chemex).jfif" alt="Pour-Over Brewers (V60, Chemex)"
+                    class="coffee-image">
+                <div class="coffee-content">
+                    <h2 class="coffee-name">Pour-Over Brewers (V60, Chemex)</h2>
+                    <p class="coffee-description">These cone-shaped brewers highlight nuanced flavors through controlled
+                        water flow. Chemex uses thicker filters for a cleaner cup, while V60 emphasizes brightness </p>
+                    <div class="brewing-methods">
+                        <h3>Usage Tip: </h3>
+                        <ul>
+                            <li><b>Grind:</b> Medium-fine (like table salt).</li>
+                            <li><b>Technique:</b> Pour in concentric circles, maintaining a steady flow. Aim for a 3-4
+                                minute total brew time</li>
+
+                        </ul>
+                    </div>
+                    <div class="price-and-cart">
+                        <p class="price">$46.50</p>
+                        <button class="btn add-to-cart" data-name="Pour-Over Brewers (V60, Chemex)"
+                            data-price="46.50">Add to Cart</button>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Coffee Card 4 -->
+            <div class="coffee-card" data-aos="fade-up" data-aos-delay="200" data-aos-duration="800">
+                <img src="images/Drip Coffee Makers (SCA-Certified).jpg" alt="Drip Coffee Makers" class="coffee-image">
+                <div class="coffee-content">
+                    <h2 class="coffee-name">Drip Coffee Makers</h2>
+                    <p class="coffee-description">Machines meeting Specialty Coffee Association standards ensure optimal
+                        water temperature (195–205°F) and even saturation (e.g., Technivorm Moccamaster) </p>
+                    <div class="brewing-methods">
+                        <h3>Usage Tip: </h3>
+                        <ul>
+                            <li>Use freshly ground beans and scale measurements (e.g., 60g/L) for consistency. Avoid
+                                glass carafes with hot plates to prevent scorching</li>
+
+                        </ul>
+                    </div>
+                    <div class="price-and-cart">
+                        <p class="price">$14.99</p>
+                        <button class="btn add-to-cart" data-name="Drip Coffee Makers" data-price="14.99">Add to
+                            Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Coffee Card 5 -->
+            <div class="coffee-card" data-aos="fade-up" data-aos-delay="200" data-aos-duration="800">
+                <img src="images/Cold Brew Makers.webp" alt="Cold Brew Makers" class="coffee-image">
+                <div class="coffee-content">
+                    <h2 class="coffee-name">Cold Brew Makers</h2>
+                    <p class="coffee-description">French presses or dedicated systems (like Toddy) steep coarse grounds
+                        in cold water for 12–24 hours, yielding a smooth, low-acid concentrate </p>
+                    <div class="brewing-methods">
+                        <h3>Usage Tip: </h3>
+                        <ul>
+                            <li>Filter the brew twice through a paper filter to remove fine sediments </li>
+
+                        </ul>
+                    </div>
+                    <div class="price-and-cart">
+                        <p class="price">$10.10</p>
+                        <button class="btn add-to-cart" data-name="Cold Brew Makers" data-price="10.10">Add to
+                            Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Coffee Card 6 -->
+            <div class="coffee-card" data-aos="fade-up" data-aos-delay="200" data-aos-duration="800">
+                <img src="images/AeroPress.webp" alt="AeroPress" class="coffee-image">
+                <div class="coffee-content">
+                    <h2 class="coffee-name">AeroPress</h2>
+                    <p class="coffee-description">A portable device combining immersion and pressure for a clean,
+                        versatile brew (espresso-like to filter strength). </p>
+                    <div class="brewing-methods">
+                        <h3>Usage Tip: </h3>
+                        <ul>
+                            <li><b>Inverted method:</b> Steep for 1–2 minutes, then press gently.</li>
+                            <li><b>Filters:</b> Paper for clarity or metal for oils</li>
+
+                        </ul>
+                    </div>
+                    <div class="price-and-cart">
+                        <p class="price">$14.29</p>
+                        <button class="btn add-to-cart" data-name="AeroPress" data-price="14.29">Add to
+                            Cart</button>
+                    </div>
+                </div>
+            </div>
+    </main>
+
+    <br><br>
+    <!-- Footer Section -->
+    <footer class="footer">
+        <div class="footer-container">
+            <!-- Brand Info -->
+            <div class="footer-brand">
+                <h2>BEAN BOUTIQUE</h2>
+                <p class="tagline">Sip. Savor. Repeat.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="coffee.html">Coffee Selection</a></li>
+                    <li><a href="equipment.html">Brewing Equipment</a></li>
+                    <li><a href="events.html">Events and Workshops</a></li>
+                    <li><a href="cart.html">Shopping Cart</a></li>
+                    <li><a href="offers.html">Special Offers and Subscriptions</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact Info -->
+            <div class="footer-contact">
+                <h3>Visit Us</h3>
+                <p><i class="fas fa-map-marker-alt"></i> 73rd Street Between 106 &, 107 St , ChanMyaThaZi, Mandalay</p>
+                <p><i class="fas fa-phone"></i> (95) 456-7890</p>
+                <p><i class="fas fa-envelope"></i> hello@beanboutique.com</p>
+                <p><i class="fas fa-clock"></i> Mon-Fri: 8AM - 8PM<br>Sat-Sun: 7AM - 9PM</p>
+            </div>
+
+            <!-- Newsletter -->
+            <div class="footer-newsletter">
+                <h3>Stay Updated</h3>
+                <p>Subscribe for exclusive offers and events!</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Your email" required>
+                    <button type="submit">Subscribe</button>
+                </form>
+            </div>
+        </div>
+
+        <!-- Copyright & Credits -->
+        <div class="footer-bottom">
+            <p>© 2025 Bean Boutique. Crafted with <i class="fas fa-heart"></i> & <i class="fas fa-coffee"></i></p>
+            <p class="sustainability"><i class="fas fa-leaf"></i> Committed to ethical sourcing & sustainability</p>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            document.getElementById("navMenu").classList.toggle("active");
+        }  
+    </script>
+    <script>
+        // Add to cart functionality
+        document.addEventListener('DOMContentLoaded', function () {
+            const addToCartButtons = document.querySelectorAll('.add-to-cart');
+
+            addToCartButtons.forEach(button => {
+                button.addEventListener('click', function () {
+                    const name = this.dataset.name;
+                    const price = this.dataset.price;
+                    const origin = "Brewing Equipments";
+                    const image = this.closest('.coffee-card').querySelector('.coffee-image').src;
+
+                    addToCart(name, price, origin, image);
+                });
+            });
+
+            // This function should match the one in the cart page
+            function addToCart(name, price, origin, image) {
+                let cart = JSON.parse(localStorage.getItem('cart')) || [];
+
+                const id = name.toLowerCase().replace(/\s+/g, '-');
+                const existingItem = cart.find(item => item.id === id);
+
+                if (existingItem) {
+                    existingItem.quantity += 1;
+                } else {
+                    cart.push({
+                        id,
+                        name,
+                        price: parseFloat(price),
+                        origin,
+                        image,
+                        quantity: 1
+                    });
+                }
+
+                localStorage.setItem('cart', JSON.stringify(cart));
+                alert(`${name} has been added to your cart!`);
+
+                // Optional: Update cart counter in navbar
+                updateCartCounter();
+            }
+
+            // Optional: Function to update cart counter in navbar
+            function updateCartCounter() {
+                const cart = JSON.parse(localStorage.getItem('cart')) || [];
+                const totalItems = cart.reduce((total, item) => total + item.quantity, 0);
+
+                // Assuming you have an element with id 'cart-counter' in your navbar
+                const counter = document.getElementById('cart-counter');
+                if (counter) {
+                    counter.textContent = totalItems;
+                    counter.style.display = totalItems > 0 ? 'block' : 'none';
+                }
+            }
+
+            // Initialize cart counter on page load
+            updateCartCounter();
+        });
+    </script>
+    <script>
+        new Typed('#productSearch', {
+            strings: ["Search for Espresso...", "Try Mocha...", "Type 'Arabica' or 'Blend'..."],
+            typeSpeed: 50,
+            backSpeed: 25,
+            attr: 'placeholder',
+            bindInputFocusEvents: true,
+            loop: true
+        });
+
+    </script>
+    <script>
+        AOS.init();
+        function filterProducts() {
+            const input = document.getElementById('productSearch').value.toLowerCase();
+            const cards = document.querySelectorAll('.coffee-card');
+
+            cards.forEach(card => {
+                const name = card.querySelector('.coffee-name').textContent.toLowerCase();
+                card.style.display = name.includes(input) ? 'block' : 'none';
+            });
+        }
+    </script>
+    
+</body>
+
+</html>
